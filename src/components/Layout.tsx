@@ -8,7 +8,6 @@ import {
   FileText,
   GitBranch,
   Info,
-  Landmark,
   LayoutDashboard,
   ListChecks,
   Menu,
@@ -55,9 +54,11 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <div className="flex h-full flex-col">
       <Link to="/" onClick={onNavigate} className="flex items-center gap-3 px-5 pt-6 pb-5">
-        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold/15 text-gold ring-1 ring-gold/30">
-          <Landmark className="h-6 w-6" />
-        </span>
+        <img
+          src="/logo.svg"
+          alt="Na-Audit logo — magnifying-glass mascot seal with Philippine sun"
+          className="h-11 w-11 shrink-0 rounded-full ring-1 ring-white/25"
+        />
         <span>
           <span className="font-display block text-lg font-extrabold leading-none text-white">
             Na<span className="text-gold">-</span>Audit
@@ -147,9 +148,7 @@ export default function Layout() {
               <Menu className="h-5 w-5" />
             </button>
             <Link to="/" className="flex items-center gap-2 lg:hidden">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-navy text-gold">
-                <Landmark className="h-5 w-5" />
-              </span>
+              <img src="/logo.svg" alt="Na-Audit logo" className="h-9 w-9 rounded-full ring-1 ring-slate-200" />
               <span className="font-display text-base font-extrabold text-navy">
                 Na<span className="text-gold">-</span>Audit
               </span>
@@ -172,9 +171,12 @@ export default function Layout() {
           <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6">
             <div className="flex flex-wrap items-start justify-between gap-6">
               <div className="max-w-md">
-                <p className="font-display text-base font-extrabold text-navy">
-                  Na<span className="text-gold">-</span>Audit
-                </p>
+                <div className="flex items-center gap-2.5">
+                  <img src="/logo.svg" alt="Na-Audit logo" className="h-10 w-10 rounded-full ring-1 ring-slate-200" />
+                  <p className="font-display text-base font-extrabold text-navy">
+                    Na<span className="text-gold">-</span>Audit
+                  </p>
+                </div>
                 <p className="mt-1 text-xs font-semibold italic text-slate-600">“Na-audit na. Naaksyunan na ba?”</p>
                 <p className="mt-1 text-xs leading-relaxed text-slate-500">
                   Follow the Findings. Track the Actions. Measure Accountability. An independent civic-tech

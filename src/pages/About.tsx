@@ -13,6 +13,23 @@ export default function About() {
         description="Na-Audit is an independent civic-tech portal that turns published Philippine audit reports into something citizens can actually search, read, and follow over time."
       />
 
+      <div className="fade-up mb-6 flex items-center gap-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
+        <img
+          src="/logo.svg"
+          alt="Na-Audit logo — a smiling magnifying-glass mascot seal with the Philippine sun and a gold check mark"
+          className="h-24 w-24 shrink-0 sm:h-32 sm:w-32"
+        />
+        <div>
+          <p className="font-display text-lg font-extrabold text-navy">
+            Na<span className="text-gold">-</span>Audit
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-slate-500">
+            Our mascot is a magnifying glass in uniform — because accountability starts with looking closely.
+            Sun and check for the Philippines and a verified finding. <span className="font-semibold italic">Na-audit na. Naaksyunan na ba?</span>
+          </p>
+        </div>
+      </div>
+
       <div className="grid gap-5 sm:grid-cols-3">
         {[
           {
